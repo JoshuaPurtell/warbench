@@ -1,0 +1,7 @@
+Warbench Initial Plan
+
+1. Define core benchmark scenarios and data model.
+2. Implement baseline Python package structure and CLI entrypoint.
+3. Add benchmark execution harness and result storage.
+4. Add tests and CI checks.
+5. Document usage, contribution, and release workflow.
